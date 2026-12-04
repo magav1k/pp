@@ -1,6 +1,7 @@
 count_day = 0
 this_temp = 0
 streak_day = 0
+max_streak = 0
 
 count_day = int(input("введите количество дней: ")) 
 if count_day >1:
@@ -11,8 +12,11 @@ if count_day >1:
        
         if this_temp > 0:
             streak_day+=1
-        
+        else:
+            if max_streak < streak_day:
+                max_streak = streak_day
+            streak_day = 0
         count_day-=1
 else : print("введите количество дней от 1")     
 
-print(f"{streak_day} дня длилась самая длинная оттепель за период")
+print(f"{max_streak} дня длилась самая длинная оттепель за период")
