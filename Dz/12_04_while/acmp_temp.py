@@ -9,12 +9,11 @@ if count_day >1:
     while count_day>0:
         this_temp = int(input())
 
-       
         if this_temp > 0:
             streak_day+=1
-        else:
-            if max_streak < streak_day:
-                max_streak = streak_day
+            if  streak_day > max_streak :
+                max_streak = streak_day  
+        else:  
             streak_day = 0
         count_day-=1
 else : print("введите количество дней от 1")     
